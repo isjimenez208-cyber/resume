@@ -76,6 +76,7 @@ header {
     margin-bottom: 10px;
 }
 
+/* -------------------------------------------------- */
 /* Skill tags */
 #skills li {
     border: 2px solid #6c63ff;
@@ -84,9 +85,9 @@ header {
     font-weight: bold;
 }
 
+
 /* -------------------------------------------------- */
 /* Projects */
-
 .card {
     height: 100%;
 }
@@ -107,34 +108,52 @@ header {
 }
 
 /* -------------------------------------------------- */
-/* Tablets */
+/* Contact */
 
+
+/* -------------------------------------------------- */
+/* Footer */
+footer {
+    background-color: var(--purple);
+    color: var(--white);
+}
+
+/* -------------------------------------------------- */
+/* Tablets */
 @media (min-width: 576px) {
     header {
         padding: 40px 20px;
     }
 
+    header h1 {
+        font-size: 2rem;
+    }
+
     .card-img-top {
         height: 225px;
     }
+
 }
 
 /* -------------------------------------------------- */
 /* Large Tablets. Mini Computers*/
-
 @media (min-width: 720px) {
     .card-img-top {
         height: 250px;
+    }
+
+    header h1 {
+        font-size: 3rem;
     }
 }
 
 /* -------------------------------------------------- */
 /* Laptops and Computers */
-
 @media (min-width: 992px) {
     header {
         padding: 60px 20px;
     }
+
 
     section[id] {
     scroll-margin-top: 60px;
