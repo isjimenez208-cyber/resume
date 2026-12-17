@@ -28,8 +28,8 @@ section[id] {
 }
 
 body {
-    background-color: #f8f9fa;
-    color: #333;
+    background-color: var(--white);
+    color: var(--light-gray);
     font-family: Arial, sans-serif;
 }
 
@@ -39,7 +39,18 @@ section {
 }
 
 h2 {
+    border-bottom: 2px solid var(--purple);
     margin-bottom: 20px;
+    font-weight: bolder;
+    color: var(--charcoal);
+}
+
+/* Navigation */
+.nav-link:hover
+ {
+    color: var(--purple);
+    background-color: var(--light-purple);
+    border-radius: 5px;
 }
 
 /* Header */
@@ -63,6 +74,14 @@ header {
 
 #skills li {
     margin-bottom: 10px;
+}
+
+/* Skill tags */
+#skills li {
+    border: 2px solid #6c63ff;
+    border-radius: 20px;
+    padding: 8px 20px;
+    font-weight: bold;
 }
 
 /* -------------------------------------------------- */
